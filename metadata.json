@@ -1,0 +1,5 @@
+{
+  "name": "CulloMoviesDB API",
+  "description": "A powerful movie and series database API with real-time Firebase sync and JSON file serving.",
+  "requestFramePermissions": []
+}
